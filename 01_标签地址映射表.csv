@@ -1,0 +1,150 @@
+标签名称,地址,数据类型,读写,画面,注释
+SYS_RunState,VW0,Word,R/W,所有,系统运行状态 (0=停止 1=运行 2=暂停 3=报警)
+SYS_FaultCode,VW2,Word,R,所有,故障代码
+SYS_RunHours,VW4,Word,R,主画面,累计运行时间-小时
+SYS_RunMinutes,VW6,Word,R,主画面,累计运行时间-分钟
+SYS_RunSeconds,VW8,Word,R,主画面,累计运行时间-秒
+SYS_ProdCount,VW10,DoubleWord,R,主画面,生产计数
+SYS_TargetCount,VW14,DoubleWord,R/W,主画面,目标产量
+SYS_DayCount,VW18,DoubleWord,R,主画面,当日产量
+SYS_ShiftCount,VW22,DoubleWord,R,主画面,当班产量
+SYS_EmergencyStop,M0.0,Bit,R,所有,急停状态
+SYS_AutoMode,M0.1,Bit,R/W,设备控制,自动模式
+SYS_ManualMode,M0.2,Bit,R,设备控制,手动模式
+SYS_SystemReady,M0.3,Bit,R,所有,系统就绪
+SYS_AlarmActive,M0.4,Bit,R,所有,报警激活
+SYS_BuzzerReset,M0.5,Bit,R/W,所有,蜂鸣器复位
+CTRL_Start,M10.0,Bit,R/W,设备控制,系统启动
+CTRL_Stop,M10.1,Bit,R/W,设备控制,系统停止
+CTRL_Pause,M10.2,Bit,R/W,设备控制,系统暂停
+CTRL_Reset,M10.3,Bit,R/W,设备控制,系统复位
+CTRL_Motor1_Start,M10.4,Bit,R/W,设备控制,电机1启动
+CTRL_Motor1_Stop,M10.5,Bit,R/W,设备控制,电机1停止
+CTRL_Motor2_Start,M10.6,Bit,R/W,设备控制,电机2启动
+CTRL_Motor2_Stop,M10.7,Bit,R/W,设备控制,电机2停止
+CTRL_Pump1_Start,M11.0,Bit,R/W,设备控制,泵1启动
+CTRL_Pump1_Stop,M11.1,Bit,R/W,设备控制,泵1停止
+CTRL_Pump2_Start,M11.2,Bit,R/W,设备控制,泵2启动
+CTRL_Pump2_Stop,M11.3,Bit,R/W,设备控制,泵2停止
+CTRL_Valve1_Open,M11.4,Bit,R/W,设备控制,阀门1开启
+CTRL_Valve1_Close,M11.5,Bit,R/W,设备控制,阀门1关闭
+CTRL_Valve2_Open,M11.6,Bit,R/W,设备控制,阀门2开启
+CTRL_Valve2_Close,M11.7,Bit,R/W,设备控制,阀门2关闭
+CTRL_Heater_On,M12.0,Bit,R/W,设备控制,加热器启动
+CTRL_Heater_Off,M12.1,Bit,R/W,设备控制,加热器停止
+CTRL_Conveyor_Start,M12.2,Bit,R/W,设备控制,传送带启动
+CTRL_Conveyor_Stop,M12.3,Bit,R/W,设备控制,传送带停止
+CTRL_CoolFan_Start,M12.4,Bit,R/W,设备控制,冷却风扇启动
+CTRL_CoolFan_Stop,M12.5,Bit,R/W,设备控制,冷却风扇停止
+STAT_Motor1,Q0.0,Bit,R,设备控制,电机1运行状态
+STAT_Motor2,Q0.1,Bit,R,设备控制,电机2运行状态
+STAT_Pump1,Q0.2,Bit,R,设备控制,泵1运行状态
+STAT_Pump2,Q0.3,Bit,R,设备控制,泵2运行状态
+STAT_Valve1_Open,Q0.4,Bit,R,设备控制,阀门1开状态
+STAT_Valve2_Open,Q0.5,Bit,R,设备控制,阀门2开状态
+STAT_Heater,Q0.6,Bit,R,设备控制,加热器运行状态
+STAT_Conveyor,Q0.7,Bit,R,设备控制,传送带运行状态
+STAT_CoolFan,Q1.0,Bit,R,设备控制,冷却风扇运行状态
+STAT_Motor1_Fault,I0.0,Bit,R,设备控制,电机1故障
+STAT_Motor2_Fault,I0.1,Bit,R,设备控制,电机2故障
+STAT_Pump1_Fault,I0.2,Bit,R,设备控制,泵1故障
+STAT_Pump2_Fault,I0.3,Bit,R,设备控制,泵2故障
+STAT_Heater_Fault,I0.4,Bit,R,设备控制,加热器故障
+STAT_Conveyor_Fault,I0.5,Bit,R,设备控制,传送带故障
+STAT_CoolFan_Fault,I0.6,Bit,R,设备控制,冷却风扇故障
+TEMP_Zone1,VW200,SignedWord,R,主画面/曲线,温度区域1 (°C, 0.1精度)
+TEMP_Zone2,VW202,SignedWord,R,主画面/曲线,温度区域2 (°C, 0.1精度)
+TEMP_Zone3,VW204,SignedWord,R,主画面/曲线,温度区域3 (°C, 0.1精度)
+TEMP_Zone4,VW206,SignedWord,R,主画面/曲线,温度区域4 (°C, 0.1精度)
+TEMP_Zone5,VW208,SignedWord,R,主画面/曲线,温度区域5 (°C, 0.1精度)
+TEMP_Setpoint1,VW210,SignedWord,R/W,参数设置,温度设定1 (°C, 0.1精度)
+TEMP_Setpoint2,VW212,SignedWord,R/W,参数设置,温度设定2 (°C, 0.1精度)
+TEMP_Setpoint3,VW214,SignedWord,R/W,参数设置,温度设定3 (°C, 0.1精度)
+TEMP_Setpoint4,VW216,SignedWord,R/W,参数设置,温度设定4 (°C, 0.1精度)
+TEMP_Setpoint5,VW218,SignedWord,R/W,参数设置,温度设定5 (°C, 0.1精度)
+TEMP_AlarmHigh1,VW220,SignedWord,R/W,参数设置,温度1高高报 (°C, 0.1精度)
+TEMP_AlarmLow1,VW222,SignedWord,R/W,参数设置,温度1低低报 (°C, 0.1精度)
+TEMP_AlarmHigh2,VW224,SignedWord,R/W,参数设置,温度2高高报 (°C, 0.1精度)
+TEMP_AlarmLow2,VW226,SignedWord,R/W,参数设置,温度2低低报 (°C, 0.1精度)
+TEMP_AlarmHigh3,VW228,SignedWord,R/W,参数设置,温度3高高报 (°C, 0.1精度)
+TEMP_AlarmLow3,VW230,SignedWord,R/W,参数设置,温度3低低报 (°C, 0.1精度)
+TEMP_AlarmHigh4,VW232,SignedWord,R/W,参数设置,温度4高高报 (°C, 0.1精度)
+TEMP_AlarmLow4,VW234,SignedWord,R/W,参数设置,温度4低低报 (°C, 0.1精度)
+TEMP_AlarmHigh5,VW236,SignedWord,R/W,参数设置,温度5高高报 (°C, 0.1精度)
+TEMP_AlarmLow5,VW238,SignedWord,R/W,参数设置,温度5低低报 (°C, 0.1精度)
+PRESS_Zone1,VW300,SignedWord,R,主画面/曲线,压力区域1 (kPa, 0.1精度)
+PRESS_Zone2,VW302,SignedWord,R,主画面/曲线,压力区域2 (kPa, 0.1精度)
+PRESS_Zone3,VW304,SignedWord,R,主画面/曲线,压力区域3 (kPa, 0.1精度)
+PRESS_Setpoint1,VW306,SignedWord,R/W,参数设置,压力设定1 (kPa, 0.1精度)
+PRESS_Setpoint2,VW308,SignedWord,R/W,参数设置,压力设定2 (kPa, 0.1精度)
+PRESS_Setpoint3,VW310,SignedWord,R/W,参数设置,压力设定3 (kPa, 0.1精度)
+PRESS_AlarmHigh1,VW312,SignedWord,R/W,参数设置,压力1高高报 (kPa, 0.1精度)
+PRESS_AlarmLow1,VW314,SignedWord,R/W,参数设置,压力1低低报 (kPa, 0.1精度)
+PRESS_AlarmHigh2,VW316,SignedWord,R/W,参数设置,压力2高高报 (kPa, 0.1精度)
+PRESS_AlarmLow2,VW318,SignedWord,R/W,参数设置,压力2低低报 (kPa, 0.1精度)
+PRESS_AlarmHigh3,VW320,SignedWord,R/W,参数设置,压力3高高报 (kPa, 0.1精度)
+PRESS_AlarmLow3,VW322,SignedWord,R/W,参数设置,压力3低低报 (kPa, 0.1精度)
+FLOW_Zone1,VW350,SignedWord,R,主画面/曲线,流量区域1 (L/min)
+FLOW_Zone2,VW352,SignedWord,R,主画面/曲线,流量区域2 (L/min)
+FLOW_Total1,VD354,DoubleWord,R,主画面,累计流量1 (L)
+FLOW_Total2,VD358,DoubleWord,R,主画面,累计流量2 (L)
+LEVEL_Tank1,VW400,SignedWord,R,主画面,液位罐1 (mm)
+LEVEL_Tank2,VW402,SignedWord,R,主画面,液位罐2 (mm)
+SPEED_Motor1,VW450,Word,R/W,设备控制,电机1速度 (rpm)
+SPEED_Motor2,VW452,Word,R/W,设备控制,电机2速度 (rpm)
+SPEED_Conveyor,VW454,Word,R/W,设备控制,传送带速度 (Hz)
+SPEED_Motor1_FB,VW456,Word,R,设备控制,电机1速度反馈 (rpm)
+SPEED_Motor2_FB,VW458,Word,R,设备控制,电机2速度反馈 (rpm)
+PID_Kp1,VW500,SignedWord,R/W,参数设置,PID1 比例系数
+PID_Ki1,VW502,SignedWord,R/W,参数设置,PID1 积分系数
+PID_Kd1,VW504,SignedWord,R/W,参数设置,PID1 微分系数
+PID_Kp2,VW506,SignedWord,R/W,参数设置,PID2 比例系数
+PID_Ki2,VW508,SignedWord,R/W,参数设置,PID2 积分系数
+PID_Kd2,VW510,SignedWord,R/W,参数设置,PID2 微分系数
+PID_Kp3,VW512,SignedWord,R/W,参数设置,PID3 比例系数
+PID_Ki3,VW514,SignedWord,R/W,参数设置,PID3 积分系数
+PID_Kd3,VW516,SignedWord,R/W,参数设置,PID3 微分系数
+ALM_Active1,M20.0,Bit,R,报警,温度1超限
+ALM_Active2,M20.1,Bit,R,报警,温度2超限
+ALM_Active3,M20.2,Bit,R,报警,温度3超限
+ALM_Active4,M20.3,Bit,R,报警,温度4超限
+ALM_Active5,M20.4,Bit,R,报警,温度5超限
+ALM_Active6,M20.5,Bit,R,报警,压力1超限
+ALM_Active7,M20.6,Bit,R,报警,压力2超限
+ALM_Active8,M20.7,Bit,R,报警,压力3超限
+ALM_Active9,M21.0,Bit,R,报警,液位1超限
+ALM_Active10,M21.1,Bit,R,报警,液位2超限
+ALM_Active11,M21.2,Bit,R,报警,电机1故障
+ALM_Active12,M21.3,Bit,R,报警,电机2故障
+ALM_Active13,M21.4,Bit,R,报警,泵1故障
+ALM_Active14,M21.5,Bit,R,报警,泵2故障
+ALM_Active15,M21.6,Bit,R,报警,加热器故障
+ALM_Active16,M21.7,Bit,R,报警,急停按下
+ALM_Ack1,M22.0,Bit,R/W,报警,温度1确认
+ALM_Ack2,M22.1,Bit,R/W,报警,温度2确认
+ALM_Ack3,M22.2,Bit,R/W,报警,温度3确认
+ALM_Ack4,M22.3,Bit,R/W,报警,温度4确认
+ALM_Ack5,M22.4,Bit,R/W,报警,温度5确认
+ALM_Ack6,M22.5,Bit,R/W,报警,压力1确认
+ALM_Ack7,M22.6,Bit,R/W,报警,压力2确认
+ALM_Ack8,M22.7,Bit,R/W,报警,压力3确认
+ALM_Ack9,M23.0,Bit,R/W,报警,液位1确认
+ALM_Ack10,M23.1,Bit,R/W,报警,液位2确认
+ALM_Ack11,M23.2,Bit,R/W,报警,电机1确认
+ALM_Ack12,M23.3,Bit,R/W,报警,电机2确认
+ALM_Ack13,M23.4,Bit,R/W,报警,泵1确认
+ALM_Ack14,M23.5,Bit,R/W,报警,泵2确认
+ALM_Ack15,M23.6,Bit,R/W,报警,加热器确认
+ALM_Ack16,M23.7,Bit,R/W,报警,急停确认
+CURVE_ChannelSelect,VW600,Word,R/W,曲线,曲线通道选择
+CURVE_TimeRange,VW602,Word,R/W,曲线,时间范围 (分钟)
+CURVE_Enable,VW604,Word,R/W,曲线,曲线记录启用
+RECIPE_Num,VW800,Word,R/W,参数设置,配方号
+RECIPE_LoadCmd,M30.0,Bit,R/W,参数设置,配方加载命令
+RECIPE_SaveCmd,M30.1,Bit,R/W,参数设置,配方保存命令
+HMI_CurScreen,VW900,Word,R/W,所有,当前画面号
+HMI_Language,VW902,Word,R/W,系统设置,语言选择
+HMI_Brightness,VW904,Word,R/W,系统设置,背光亮度
+HMI_DataLogEnable,VW906,Word,R/W,数据报表,数据记录使能
+HMI_LogInterval,VW908,Word,R/W,系统设置,记录间隔 (秒)
+HMI_UserLevel,VW910,Word,R/W,用户登录,当前用户等级
